@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ashwini Kathole - Data Science Engineering Student & Web Developer">
+  <title>Ashwini Kathole | Portfolio</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#" class="logo">Ashwini<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu-btn"><i class="fa-solid fa-bars"></i></div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero hidden">
+    <div class="hero-content">
+      <p class="greeting">Hello, I'm</p>
+      <h1 class="name">Ashwini Kathole</h1>
+      <h2 class="tagline">Data Science Student & Web Developer</h2>
+      <p class="description">
+        Passionate about coding, AI, and building creative web solutions. Currently pursuing my B.Tech in Data Science
+        at MIT AOE Pune.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="img-wrapper">
+        <img src="profile.jpg" alt="Ashwini Kathole" id="profile-img">
+        <label for="photo-upload" class="photo-overlay">
+          <i class="fa-solid fa-camera"></i>
+          <span>Change Photo</span>
+        </label>
+        <input type="file" id="photo-upload" accept="image/*" style="display: none;">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about" class="about hidden">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-container glass-card">
+      <div class="about-text">
+        <h3>My Journey</h3>
+        <p>I am a Data Science Engineering student graduating in 2029. My passion lies in solving real-world problems
+          using data and creating seamless user experiences on the web.</p>
+        <p>I aspire to become a Data Scientist and continuously learn new technologies to stay ahead in the tech
+          landscape.</p>
+
+        <div class="education-details">
+          <h4>Education</h4>
+          <ul>
+            <li><i class="fa-solid fa-graduation-cap"></i> <strong>B.Tech Data Science</strong> - MIT AOE Pune (Expected
+              2029)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills hidden">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="skills-grid">
+      <!-- Skill Card -->
+      <div class="skill-card glass-card">
+        <i class="fa-brands fa-python"></i>
+        <h3>Python</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+      </div>
+      <!-- Skill Card -->
+      <div class="skill-card glass-card">
+        <i class="fa-solid fa-code"></i>
+        <h3>C </h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 75%;"></div>
+        </div>
+      </div>
+      <!-- Skill Card -->
+      <div class="skill-card glass-card">
+        <i class="fa-brands fa-html5"></i>
+        <h3>Web Development</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 90%;"></div>
+        </div>
+      </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects hidden">
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+    <div class="projects-grid">
+      <div class="project-card glass-card">
+        <div class="project-content">
+          <h3>Portfolio Website</h3>
+          <p>A modern, responsive personal portfolio built with HTML, CSS, and glassmorphism design principles.</p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>UI/UX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass-card">
+        <div class="project-content">
+          <h3>Python Problem Solving</h3>
+          <p>A collection of algorithmic challenges and data structure implementations in Python.</p>
+          <div class="tags">
+            <span>Python</span><span>Algorithms</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="certificates hidden">
+    <h2 class="section-title">My <span>Certifications</span></h2>
+    <div class="certs-grid">
+      <div class="cert-card glass-card">
+        <i class="fa-solid fa-certificate cert-icon"></i>
+        <h3>Python Essentials 1</h3>
+        <p class="issuer">Cisco Networking Academy</p>
+        <span class="year">2026</span>
+      </div>
+
+      <div class="cert-card glass-card">
+        <i class="fa-solid fa-certificate cert-icon"></i>
+        <h3>Python Essentials 2</h3>
+        <p class="issuer">Cisco Networking Academy</p>
+        <span class="year">2026</span>
+      </div>
+
+      <div class="cert-card glass-card" onclick="window.open('https://1drv.ms/b/c/B93F2D61428A7B76/IQBX9GxqoMKEQrn0sw6wr7ZqAaw8Rpu5kulQewckzdnQ1y0?e=Zoeauc', '_blank')" style="cursor: pointer;" title="View Certificate">
+        <i class="fa-solid fa-certificate cert-icon"></i>
+        <h3>IYMC Participation</h3>
+        <p class="issuer">International Youth Math Challenge</p>
+        <span class="year">2025</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact hidden">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <div class="contact-container glass-card">
+      <p class="contact-desc">I'm currently looking for new opportunities. Whether you have a question or just want to
+        say hi, I'll try my best to get back to you!</p>
+
+      <div class="contact-info">
+        <div class="info-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>ashvinikathole4@gmail.com</span>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>7756857168</span>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="https://github.com/AshwiniXDev" target="_blank" class="social-icon"><i
+            class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/ashwini-kathole-6b16663b1" target="_blank" class="social-icon"><i
+            class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Ashwini Kathole. Designed with <i class="fa-solid fa-heart" style="color: #ff00c8;"></i></p>
+  </footer>
+
+  <!-- MINIMAL JAVASCRIPT FOR ANIMATIONS AND MOBILE MENU -->
+  <script>
+    // Intersection Observer for Scroll Animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    const hiddenElements = document.querySelectorAll('.hidden');
+    hiddenElements.forEach((el) => observer.observe(el));
+
+    // Mobile Menu Toggle
+    const menuBtn = document.querySelector('.menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Photo Upload Logic
+    const photoUpload = document.getElementById('photo-upload');
+    const profileImg = document.getElementById('profile-img');
+
+    // Load saved photo from localStorage if it exists
+    const savedPhoto = localStorage.getItem('profilePhoto');
+    if (savedPhoto) {
+      profileImg.src = savedPhoto;
+    }
+
+    photoUpload.addEventListener('change', function (event) {
+      const file = event.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          const imageUrl = e.target.result;
+          profileImg.src = imageUrl;
+          // Save to localStorage so it persists across reloads
+          localStorage.setItem('profilePhoto', imageUrl);
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+  </script>
+</body>
+
+</html>
